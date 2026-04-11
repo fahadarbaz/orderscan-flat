@@ -1,0 +1,46 @@
+name: orderscan_verify
+description: Handwritten Order Sheet Verification App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Claude Vision OCR (AI-powered)
+  http: ^1.2.0
+
+  # ML Kit OCR (offline fallback)
+  google_mlkit_text_recognition: ^0.14.0
+
+  # Image picking
+  image_picker: ^1.1.2
+
+  # Storage — for saving API key securely
+  path_provider: ^2.1.2
+  shared_preferences: ^2.3.0
+
+  # Excel Export
+  excel: ^4.0.6
+
+  # File sharing
+  share_plus: ^10.0.0
+  permission_handler: ^11.4.0
+
+  # Utilities
+  uuid: ^4.4.0
+  intl: ^0.19.0
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

@@ -1,0 +1,20 @@
+workflows:
+  android-build:
+    name: Android APK Build
+    max_build_duration: 40
+    environment:
+      flutter: 3.24.0
+    scripts:
+      - name: Get packages
+        script: flutter pub get
+      - name: Build APK
+        script: flutter build apk --debug
+    artifacts:
+      - build/app/outputs/apk/debug/*.apk
+    publishing:
+      email:
+        recipients:
+          - your@email.com
+        notify:
+          success: true
+          failure: true
